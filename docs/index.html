@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Virada Solidária — Unisocial · 20 de dezembro</title>
+  <meta name="description" content="Virada Solidária: evento do projeto Unisocial para proporcionar uma virada de ano confortável aos moradores.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Jost:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ CAPA ============ -->
+  <header class="hero">
+    <!-- --- anexe a imagem de capa aqui --- (fundo do céu estrelado/relógio, ideal 1920x1080, salve como images/capa.jpg) -->
+    <div class="hero__bg slot" data-label="Imagem de capa">
+      <img src="images/capa.jpg" alt="" aria-hidden="true">
+    </div>
+
+    <div class="hero__content">
+      <!-- --- anexe a logo UNISOCIAL aqui --- (PNG com fundo transparente, salve como images/logo-unisocial.png) -->
+      <div class="slot slot--logo hero__logo" data-label="Logo Unisocial">
+        <img src="images/logo-unisocial.png" alt="Unisocial">
+      </div>
+
+      <h1 class="title">
+        <span class="title__top">VIRADA</span>
+        <span class="title__bottom">SOLIDÁRIA</span>
+      </h1>
+      <p class="date">20 DE DEZEMBRO</p>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- ============ CONHEÇA O PROJETO ============ -->
+    <a class="pill" href="#projeto">CONHEÇA O PROJETO UNISOCIAL</a>
+
+    <section class="about" id="projeto">
+      <!-- --- anexe a imagem de página aqui --- (foto vertical do projeto, ideal 800x1000, salve como images/pagina.jpg)
+           Esta imagem gira 360° em 3D. A frente e o verso usam a MESMA foto: se trocar o arquivo, troque nos dois <img>. -->
+      <div class="about__photo">
+        <div class="flip">
+          <div class="slot flip__face" data-label="Imagem de página">
+            <img src="images/pagina.jpg" alt="Voluntários do projeto Unisocial">
+          </div>
+          <div class="slot flip__face flip__face--back" data-label="Imagem de página (verso)">
+            <img src="images/pagina.jpg" alt="" aria-hidden="true">
+          </div>
+        </div>
+      </div>
+
+      <div class="about__text">
+        <!-- --- anexe a logo VIRADA SOLIDÁRIA + UNISOCIAL aqui --- (PNG transparente, salve como images/logo-virada-unisocial.png) -->
+        <div class="slot slot--logo about__logo" data-label="Logo Virada Solidária + Unisocial">
+          <img src="images/logo-virada-unisocial.png" alt="Virada Solidária e Unisocial">
+        </div>
+
+        <p>O projeto Unisocial tem como objetivo trazer auxílio social, físico e espiritual às pessoas de comunidades próximas de onde o projeto é aplicado. O projeto é realizado pelo grupo evangelístico da Igreja Universal do Reino de Deus.</p>
+        <p>Neste mês de dezembro, o projeto realizará o evento Virada Solidária, que tem como objetivo proporcionar uma virada de ano confortável para os moradores.</p>
+      </div>
+    </section>
+
+    <!-- ============ CARROSSEL ============ -->
+    <section class="carousel" aria-label="Fotos do projeto">
+      <div class="carousel__track" id="track">
+        <!-- --- anexe a imagem 1 do carrossel aqui --- (images/carrossel-1.jpg, vertical 600x800) -->
+        <figure class="card slot" data-label="Carrossel 1"><img src="images/carrossel-1.jpg" alt="Foto 1 do projeto"></figure>
+        <!-- --- anexe a imagem 2 do carrossel aqui --- (images/carrossel-2.jpg) -->
+        <figure class="card slot" data-label="Carrossel 2"><img src="images/carrossel-2.jpg" alt="Foto 2 do projeto"></figure>
+        <!-- --- anexe a imagem 3 do carrossel aqui --- (images/carrossel-3.jpg) -->
+        <figure class="card slot" data-label="Carrossel 3"><img src="images/carrossel-3.jpg" alt="Foto 3 do projeto"></figure>
+        <!-- --- anexe a imagem 4 do carrossel aqui --- (images/carrossel-4.jpg) -->
+        <figure class="card slot" data-label="Carrossel 4"><img src="images/carrossel-4.jpg" alt="Foto 4 do projeto"></figure>
+        <!-- --- anexe a imagem 5 do carrossel aqui --- (images/carrossel-5.jpg) -->
+        <figure class="card slot" data-label="Carrossel 5"><img src="images/carrossel-5.jpg" alt="Foto 5 do projeto"></figure>
+        <!-- para mais fotos, copie um bloco <figure> acima e troque o nome do arquivo. O carrossel gira sozinho e repete as fotos automaticamente. -->
+      </div>
+    </section>
+
+    <!-- ============ CHAMADA FINAL ============ -->
+    <section class="cta">
+      <p class="cta__text">SEJA UM COLABORADOR</p>
+      <p class="cta__text cta__text--strong">DOE 1KG DE ALIMENTO</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
