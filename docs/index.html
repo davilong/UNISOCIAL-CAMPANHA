@@ -14,7 +14,7 @@
 
   <!-- ============ CAPA ============ -->
   <header class="hero">
-    <!-- --- anexe a imagem de capa aqui --- (fundo do céu estrelado/relógio, ideal 1600x900, salve como images/capa.jpg) -->
+    <!-- --- anexe a imagem de capa aqui --- (fundo do céu estrelado/relógio, ideal 1920x1080, salve como images/capa.jpg) -->
     <div class="hero__bg slot" data-label="Imagem de capa">
       <img src="images/capa.jpg" alt="" aria-hidden="true">
     </div>
@@ -38,9 +38,17 @@
     <a class="pill" href="#projeto">CONHEÇA O PROJETO UNISOCIAL</a>
 
     <section class="about" id="projeto">
-      <!-- --- anexe a imagem de página aqui --- (foto vertical do projeto, ideal 800x1000, salve como images/pagina.jpg) -->
-      <div class="about__photo slot" data-label="Imagem de página">
-        <img src="images/pagina.jpg" alt="Voluntários do projeto Unisocial">
+      <!-- --- anexe a imagem de página aqui --- (foto vertical do projeto, ideal 800x1000, salve como images/pagina.jpg)
+           Esta imagem gira 360° em 3D. A frente e o verso usam a MESMA foto: se trocar o arquivo, troque nos dois <img>. -->
+      <div class="about__photo">
+        <div class="flip">
+          <div class="slot flip__face" data-label="Imagem de página">
+            <img src="images/pagina.jpg" alt="Voluntários do projeto Unisocial">
+          </div>
+          <div class="slot flip__face flip__face--back" data-label="Imagem de página (verso)">
+            <img src="images/pagina.jpg" alt="" aria-hidden="true">
+          </div>
+        </div>
       </div>
 
       <div class="about__text">
@@ -56,7 +64,7 @@
 
     <!-- ============ CARROSSEL ============ -->
     <section class="carousel" aria-label="Fotos do projeto">
-      <div class="carousel__track" id="track" tabindex="0">
+      <div class="carousel__track" id="track">
         <!-- --- anexe a imagem 1 do carrossel aqui --- (images/carrossel-1.jpg, vertical 600x800) -->
         <figure class="card slot" data-label="Carrossel 1"><img src="images/carrossel-1.jpg" alt="Foto 1 do projeto"></figure>
         <!-- --- anexe a imagem 2 do carrossel aqui --- (images/carrossel-2.jpg) -->
@@ -67,23 +75,14 @@
         <figure class="card slot" data-label="Carrossel 4"><img src="images/carrossel-4.jpg" alt="Foto 4 do projeto"></figure>
         <!-- --- anexe a imagem 5 do carrossel aqui --- (images/carrossel-5.jpg) -->
         <figure class="card slot" data-label="Carrossel 5"><img src="images/carrossel-5.jpg" alt="Foto 5 do projeto"></figure>
-        <!-- para mais fotos, copie um bloco <figure> acima e troque o nome do arquivo -->
-      </div>
-      <div class="carousel__nav">
-        <button type="button" id="prev" aria-label="Foto anterior">&#8249;</button>
-        <button type="button" id="next" aria-label="Próxima foto">&#8250;</button>
+        <!-- para mais fotos, copie um bloco <figure> acima e troque o nome do arquivo. O carrossel gira sozinho e repete as fotos automaticamente. -->
       </div>
     </section>
 
     <!-- ============ CHAMADA FINAL ============ -->
     <section class="cta">
-      <!-- troque o link abaixo pelo WhatsApp ou formulário de inscrição -->
-      <a class="cta__link" href="#" id="colabore">SEJA UM COLABORADOR</a>
-
-      <!-- --- anexe a logo DOE 1KG aqui --- (PNG transparente, salve como images/logo-doe1kg.png) -->
-      <div class="slot slot--logo cta__logo" data-label="Logo Doe 1kg">
-        <img src="images/logo-doe1kg.png" alt="Doe 1kg">
-      </div>
+      <p class="cta__text">SEJA UM COLABORADOR</p>
+      <p class="cta__text cta__text--strong">DOE 1KG DE ALIMENTO</p>
     </section>
   </main>
 
